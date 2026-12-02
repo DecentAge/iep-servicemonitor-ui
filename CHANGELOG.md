@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [0.4.6] - 2026-12-02
+### Changed
+- CSP allows Cloudflare Web Analytics (`static.cloudflareinsights.com`, `cloudflareinsights.com`).
+- Stopped caching `env.config.js` in nginx.
+
 ## [0.4.5] - 2026-11-22
 ### Added
 - Add a statistics counting script and a Content-Security-Policy header.
